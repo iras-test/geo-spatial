@@ -1,0 +1,89 @@
+.geo-map-upload {
+  margin: 12px;
+  padding: 10px;
+  border: 1px dashed #d0d7de;
+  border-radius: 8px;
+  font: 13px/1.4 system-ui, "Segoe UI", Roboto, sans-serif;
+  color: #1f2328;
+  text-align: left;
+}
+
+.geo-map-upload.is-dragging {
+  border-color: #0969da;
+  background: #ddf4ff;
+}
+
+.geo-map-upload__buttons {
+  display: flex;
+  gap: 6px;
+}
+
+.geo-map-upload__button {
+  flex: 1;
+  padding: 6px 10px;
+  border: 1px solid #0969da;
+  border-radius: 6px;
+  background: #0969da;
+  font: inherit;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+}
+
+.geo-map-upload__button--secondary {
+  background: #fff;
+  color: #0969da;
+}
+
+.geo-map-upload__button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.geo-map-upload__hint {
+  margin-top: 6px;
+  font-size: 11px;
+  color: #6e7781;
+}
+
+.geo-map-upload__messages {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 12px;
+}
+
+.geo-map-upload__message {
+  display: flex;
+  gap: 6px;
+  padding: 2px 0;
+}
+
+.geo-map-upload__message::before {
+  flex: 0 0 auto;
+  font-weight: 700;
+}
+
+.geo-map-upload__message--success {
+  color: #1a7f37;
+}
+
+.geo-map-upload__message--success::before {
+  content: "✓";
+}
+
+.geo-map-upload__message--warning {
+  color: #9a6700;
+}
+
+.geo-map-upload__message--warning::before {
+  content: "!";
+}
+
+.geo-map-upload__message--error {
+  color: #cf222e;
+}
+
+.geo-map-upload__message--error::before {
+  content: "✕";
+}

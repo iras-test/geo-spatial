@@ -1,0 +1,135 @@
+.geo-map-layers {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  box-sizing: border-box;
+  font: 13px/1.4 system-ui, "Segoe UI", Roboto, sans-serif;
+  color: #1f2328;
+  background: #fff;
+  text-align: left;
+}
+
+.geo-map-layers__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 12px 8px;
+}
+
+.geo-map-layers__title {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.geo-map-layers__count {
+  margin-left: auto;
+  font-size: 11px;
+  color: #6e7781;
+  font-variant-numeric: tabular-nums;
+}
+
+.geo-map-layers__search {
+  margin: 0 12px 8px;
+  padding: 6px 8px;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.geo-map-layers__actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 12px 8px;
+  border-bottom: 1px solid #eaeef2;
+}
+
+.geo-map-layers__action {
+  padding: 4px 10px;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  background: #f6f8fa;
+  font: inherit;
+  font-size: 12px;
+  color: inherit;
+  cursor: pointer;
+}
+
+.geo-map-layers__action:hover:not(:disabled) {
+  background: #eaeef2;
+}
+
+.geo-map-layers__action:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.geo-map-layers__list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 4px 4px 12px;
+}
+
+.geo-map-layers__group-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+}
+
+.geo-map-layers__group-toggle {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 4px;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  font: inherit;
+  font-weight: 600;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.geo-map-layers__group-toggle:hover {
+  background: #f3f4f6;
+}
+
+.geo-map-layers__chevron {
+  width: 10px;
+  color: #6e7781;
+}
+
+.geo-map-layers__items {
+  margin: 0;
+  padding: 0 0 4px 30px;
+  list-style: none;
+}
+
+.geo-map-layers__item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 8px 3px 0;
+  cursor: pointer;
+}
+
+.geo-map-layers__label {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.geo-map-layers__type {
+  font-size: 11px;
+  color: #6e7781;
+}
+
+.geo-map-layers__empty {
+  padding: 12px;
+  color: #6e7781;
+}

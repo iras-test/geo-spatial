@@ -1,6 +1,6 @@
 {
   "name": "@yoya/geo-map",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "main": "./dist/geo-map.cjs.js",
   "module": "./dist/geo-map.es.js",
@@ -15,8 +15,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "vite build",
-    "prepare": "vite build"
+    "build": "vite build"
   },
   "peerDependencies": {
     "react": "^18.0.0 || ^19.0.0",
